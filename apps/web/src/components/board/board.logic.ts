@@ -17,8 +17,9 @@ export function resolveBoardColumn(
   input: { readonly now: string; readonly configLoaded: boolean },
 ): BoardColumn {
   // Without the server config the sidebar treats settled and snoozed as unknown; so does the board.
-  if (input.configLoaded && thread.settledOverride === "settled") return "done";
+  // Snooze outranks settle, as in the sidebar: snoozing a settled thread keeps it settled.
   if (input.configLoaded && effectiveSnoozed(thread, { now: input.now })) return "snoozed";
+  if (input.configLoaded && thread.settledOverride === "settled") return "done";
   switch (resolveSidebarRowStatus(thread)) {
     case "approval":
     case "input":

@@ -44,6 +44,16 @@ describe("resolveBoardColumn", () => {
     expect(resolveBoardColumn(snoozed, { now, configLoaded: false })).toBe("ready");
   });
 
+  it("shows a snoozed settled thread as snoozed, as the sidebar does", () => {
+    const settledSnoozed = makeThreadFixture({
+      settledOverride: "settled",
+      settledAt: now,
+      snoozedAt: now,
+      snoozedUntil: "2099-01-01T00:00:00.000Z",
+    });
+    expect(resolveBoardColumn(settledSnoozed, loaded)).toBe("snoozed");
+  });
+
   it("wakes a snooze whose time has passed", () => {
     const woke = makeThreadFixture({ snoozedAt: now, snoozedUntil: "2026-03-09T11:00:00.000Z" });
     expect(resolveBoardColumn(woke, loaded)).toBe("ready");
