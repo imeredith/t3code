@@ -85,6 +85,7 @@ import {
   SquarePenIcon,
   TextSearchIcon,
   UserPlusIcon,
+  SquareKanbanIcon,
   WorkflowIcon,
 } from "lucide-react";
 import { openThreadFind } from "./chat/threadFindStore";
@@ -1858,6 +1859,17 @@ function OpenCommandPaletteDialog(props: {
       },
     });
   }
+
+  actionItems.push({
+    kind: "action",
+    value: "action:board",
+    searchTerms: ["board", "kanban", "columns", "threads", "overview"],
+    title: gt("Open board", { $context: "kanban board of threads" }),
+    icon: <SquareKanbanIcon className={ITEM_ICON_CLASS} />,
+    run: async () => {
+      await navigate({ to: "/board" });
+    },
+  });
 
   actionItems.push({
     kind: "action",
