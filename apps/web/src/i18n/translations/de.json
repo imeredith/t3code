@@ -13281,5 +13281,35 @@
   "38785e57e9d383b9": "Projekt hinzufügen und verschieben",
   "47d674b1232b75b5": "{count, plural, =1 {Pull Requests gesucht} other {{count}-mal nach Pull Requests gesucht}}",
   "bd9130b2a7ca2500": "{count, plural, =1 {Versucht, nach Pull Requests zu suchen} other {{count}-mal versucht, nach Pull Requests zu suchen}}",
-  "f0dd2a6ab5be5bf0": "{status, select, inProgress {Pull Requests werden gesucht} completed {Pull Requests gesucht} failed {Suche nach Pull Requests fehlgeschlagen} declined {Suche nach Pull Requests abgelehnt} stopped {Suche nach Pull Requests beendet} other {Pull Requests werden gesucht}}"
+  "f0dd2a6ab5be5bf0": "{status, select, inProgress {Pull Requests werden gesucht} completed {Pull Requests gesucht} failed {Suche nach Pull Requests fehlgeschlagen} declined {Suche nach Pull Requests abgelehnt} stopped {Suche nach Pull Requests beendet} other {Pull Requests werden gesucht}}",
+  "4f41a1216b6c898e": "Open board",
+  "18308b76572bfc6f": "Answer what the thread is waiting on first.",
+  "ce70a46c3012f769": "Snoozed",
+  "d552e88d964f8ddd": "Drop a thread here to snooze it",
+  "147a1455ea6f6ead": "Working",
+  "e2c1cf20091d04fe": "No agents are working",
+  "09ee120d5e4cd408": "Needs you",
+  "437dfce0ca596beb": "Nothing is waiting on you",
+  "d21df81d241652db": "Ready",
+  "1826825ba9e5fe57": "No threads to review",
+  "5a272057a207b8a1": "Done",
+  "6c2a4dc1ce462803": "Drop a thread here to settle it",
+  "50113a71a537cd35": "{count} more",
+  "84d9a251b1cec7e8": "Board",
+  "cc99eb444e7bf107": [
+    "Snooze",
+    " ",
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      }
+    },
+    " ",
+    "until"
+  ],
+  "70d4bb4009b14156": "Board"
 }
